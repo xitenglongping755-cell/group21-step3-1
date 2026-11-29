@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - 'frontend/**'
+      - 'fromtend/**'
       - '.github/workflows/main_gen13-app-step3-1-5211-fe.yml'
   workflow_dispatch:
 jobs:
@@ -15,7 +15,7 @@ jobs:
       contents: read
     defaults:
       run:
-        working-directory: frontend
+        working-directory: fromtend
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Set up Node.js version
